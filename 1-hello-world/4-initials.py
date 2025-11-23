@@ -1,0 +1,6 @@
+print('M       M  L')
+print('MM     MM  L')
+print('M M   M M  L')
+print('M  M M  M  L')
+print('M   M   M  L')
+print('M       M  LLLLL')
